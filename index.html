@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>محمد و مهسا | کارت عروسی ۲۷ آذر</title>
+<meta name="description" content="دعوت به جشن عروسی محمد و مهسا — جمعه ۲۷ آذر، تالار پذیرایی داریوش">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== پاکت ساده و شیک — با کلیک روی خود پاکت باز می‌شود ===== -->
+<div id="envelopeScreen">
+  <div class="env-wrap">
+    <div class="env-hint">📩 یک کارت دعوت برای شما رسیده است</div>
+    <div class="envelope" id="envelope" title="برای باز شدن لمس کنید">
+      <div class="env-back"></div>
+      <div class="env-letter"><span>💍</span></div>
+      <div class="env-pocket"></div>
+      <div class="env-flap"></div>
+      <button class="wax-seal" id="sealBtn" aria-label="باز کردن">❤</button>
+    </div>
+    <div class="seal-label">روی پاکت بزنید تا باز شود</div>
+    <button class="open-btn" id="openBtn">باز کردن پاکت</button>
+  </div>
+</div>
+
+<!-- ===== تک‌صفحه: کارت اصلی + آدرس و مسیریابی ===== -->
+<main id="main" class="hidden">
+  <div class="page">
+
+    <!-- کارت عین تصویر خودتان -->
+    <section class="card-sec">
+      <div class="card-holder" id="cardHolder">
+        <img src="card.jpg" alt="کارت عروسی محمد و مهسا — عباسی و سبایلی" class="card-img">
+        <button class="zoom-fab" id="zoomFab" title="بزرگ‌نمایی">⤢</button>
+      </div>
+      <div class="tap-hint">برای بزرگ‌نمایی روی کارت بزنید 🔍</div>
+    </section>
+
+    <!-- آدرس و مسیریابی — هم‌تم با کارت -->
+    <section class="loc-card">
+      <h2 class="nastaliq">آدرس و مسیریابی</h2>
+      <p class="addr nastaliq">تهرانپارس — انتهای بلوار پروین — بلوار شاهد —<br>نرسیده به خیابان دماوند، لاین کندرو<br><b>تالار پذیرایی داریوش</b></p>
+      <div class="route-btns">
+        <a class="route gmap" href="https://www.google.com/maps/search/?api=1&query=%D8%AA%D8%A7%D9%84%D8%A7%D8%B1+%D9%85%D8%AC%D9%84%D9%84+%D8%AF%D8%A7%D8%B1%DB%8C%D9%88%D8%B4+%D8%AA%D9%87%D8%B1%D8%A7%D9%86%D9%BE%D8%A7%D8%B1%D8%B3+%D8%A8%D9%84%D9%88%D8%A7%D8%B1+%D9%BE%D8%B1%D9%88%DB%8C%D9%86+%D8%A8%D9%84%D9%88%D8%A7%D8%B1+%D8%B4%D8%A7%D9%87%D8%AF" target="_blank" rel="noopener">گوگل‌مپ 🗺️</a>
+        <a class="route neshan" href="https://nshn.ir/f97bvXBhYxTNbY" target="_blank" rel="noopener">نشان 📌</a>
+        <a class="route balad" href="https://balad.ir/p/3N6BwAkZw8MQsc" target="_blank" rel="noopener">بلد 🧭</a>
+      </div>
+      <div class="qr-box">
+        <img src="qr.png" alt="کیوآرکد لوکیشن تالار">
+        <div class="qr-cap nastaliq">با دوربین گوشی اسکن کنید<br>مستقیم وارد گوگل‌مپ می‌شوید</div>
+      </div>
+      <div id="countdown" class="countdown">…</div>
+      <p class="note nastaliq">روی هر دکمه بزنید تا مسیریابی شروع شود<br>این لینک را برای خانواده و مهمانان بفرستید 🤍</p>
+    </section>
+
+    <footer class="foot">محمد و مهسا • جمعه ۲۷ آذر • تالار پذیرایی داریوش</footer>
+    <div class="bottom-space"></div>
+  </div>
+
+  <!-- نوار پایین مثل نمونه: اشتراک + تمام‌صفحه -->
+  <div class="bottom-bar">
+    <button class="share-pill" id="shareBtn">اشتراک <span>⎘</span></button>
+    <button class="full-btn" id="fullBtn" title="بزرگ‌نمایی">⤢</button>
+  </div>
+</main>
+
+<!-- ===== بزرگ‌نمایی کارت ===== -->
+<div id="lightbox" class="hidden">
+  <div class="lb-back"></div>
+  <div class="lb-card">
+    <button id="lbClose" class="lb-close">✕</button>
+    <div class="lb-scroll"><img src="card.jpg" alt="کارت عروسی" class="lb-img"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
